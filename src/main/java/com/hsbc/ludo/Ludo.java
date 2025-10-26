@@ -1,11 +1,13 @@
 package com.hsbc.ludo;
 
 public class Ludo {
+
     public void ludo(String str){
         int A=0;
         int B=0;
         int C=0;
         int D=0;
+
         str.length();
         int length=str.length();
         for(int i=0;i<str.length()-1;i=i+1){

@@ -16,7 +16,7 @@ public class Chess {
         }
         if(X>O){
             System.out.println("X is the winner");
-        } else if (O>X) {
+        }else if(O>X) {
             System.out.println("O is the winner");
         }
     }

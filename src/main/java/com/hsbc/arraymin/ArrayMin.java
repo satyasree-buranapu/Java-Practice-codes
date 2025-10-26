@@ -1,6 +1,7 @@
 package com.hsbc.arraymin;
 
 public class ArrayMin {
+
     public void arraymin(){
         int[] a=new int[5];
         a[0]=10;

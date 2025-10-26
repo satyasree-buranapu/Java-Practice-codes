@@ -2,9 +2,11 @@ package com.hsbc.consecutive;
 
 public class Consecutive {
     public void consecutive(String str){
+
         //String str1="Satya";
         str.length();
         int length=str.length();
+
         for(int i=0;i<=length-2;i=i+1){
             str.charAt(i);
             char ch=str.charAt(i);
@@ -31,9 +33,8 @@ public class Consecutive {
                if(ch==ch1){
                // System.out.println();
             }else if(ch!=ch1){
-                   System.out.println(ch);
+                   System.out.print(ch);
                }
-
         }
 
     }

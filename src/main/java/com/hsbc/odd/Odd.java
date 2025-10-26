@@ -26,4 +26,9 @@ public class Odd {
         }
 
     }
+
+    public static void main(String[] args) {
+        Odd odd=new Odd();
+        odd.odd();
+    }
 }

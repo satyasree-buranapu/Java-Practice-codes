@@ -12,4 +12,9 @@ public class Start {
             System.out.println(false);
         }
     }
+
+    public static void main(String[] args) {
+        Start start=new Start();
+        start.start();
+    }
 }

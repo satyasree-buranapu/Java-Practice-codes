@@ -8,6 +8,11 @@ public class Characters {
         System.out.println(length);
 
     }
+
+    public static void main(String[] args) {
+        Characters characters=new Characters();
+        characters.characters();
+    }
 }
 
 

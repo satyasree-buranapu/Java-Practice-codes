@@ -1,6 +1,7 @@
 package com.hsbc.duplicate;
 
 public class Duplicate {
+
     public void duplicate(){
         String str="SATYA";
         str.length();
@@ -18,5 +19,10 @@ public class Duplicate {
             }
         }
 
+    }
+
+    public static void main(String[] args) {
+        Duplicate duplicate=new Duplicate();
+        duplicate.duplicate();
     }
 }

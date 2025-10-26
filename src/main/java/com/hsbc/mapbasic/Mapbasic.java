@@ -28,7 +28,6 @@ public class Mapbasic {
         Mapbasic mapbasic=new Mapbasic();
         mapbasic.map();
 
-
     }
 }
 

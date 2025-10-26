@@ -4,8 +4,10 @@ public class Hello {
     public void hello(){
         String str = "hi my name is satyasree";
         String search = "satya";
+
         int searchlength=4;
         int searchindex=0;
+
         str.length();
         int length=str.length();
         for(int i=0;i<=length-1;i=i+1) {

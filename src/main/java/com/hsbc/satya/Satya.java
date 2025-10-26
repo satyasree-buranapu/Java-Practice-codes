@@ -19,5 +19,10 @@ public class Satya {
 
         }
 
+    public static void main(String[] args) {
+        Satya satya=new Satya();
+        satya.satya();
+    }
+
     }
 

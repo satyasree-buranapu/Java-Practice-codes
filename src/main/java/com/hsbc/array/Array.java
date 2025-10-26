@@ -1,10 +1,12 @@
 package com.hsbc.array;
 
 public class Array {
+
     public void array(){
+
         int[] a=new int[10];
         String[] b=new String[10];
-        b [0]="SATYA";
+        b[0]="SATYA";
         b[1]="SREE";
         for(int i=0;i<b.length;i++){
             System.out.println(b[i]);

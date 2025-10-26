@@ -1,6 +1,7 @@
 package com.hsbc.arraymax;
 
 public class ArrayMax {
+
     public void arraymax(){
         int[] a=new int[6];
         a[0]=7;

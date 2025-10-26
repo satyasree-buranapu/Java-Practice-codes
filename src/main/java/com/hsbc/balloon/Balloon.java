@@ -1,13 +1,17 @@
 package com.hsbc.balloon;
 
 public class Balloon {
+
     public void balloon(){
+
         String collectionBalloon = "YRGBYGRR";
         String balloonCost= "Y3R6G2B1";
+
         int YellowBalloonCost =0;
         int RedBalloonCost=0;
         int GreenBalloonCost=0;
         int BlueBalloonCost=0;
+
          for(int i=0;i<balloonCost.length();i=i+1){
              char color=balloonCost.charAt(i);
              if(color=='Y'){

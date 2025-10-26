@@ -14,5 +14,10 @@ public class Circle {
          System.out.println("Area"+"="+ areaofCircle);
         //System.out.println("Area of circle for radius "+radius +" is "+areaofCircle);
     }
+
+    public static void main(String[] args) {
+        Circle circle=new Circle();
+        circle.circle();
+    }
 }
 //Area of circle for radius 5 is 100

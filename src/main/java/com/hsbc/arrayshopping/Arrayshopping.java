@@ -6,7 +6,7 @@ public class Arrayshopping {
         double amount[] = new double[]{400, 200, 1000, 2000};
         double total=0;
 
-        for (int i = 0; i < productName.length; i++) {
+        for(int i = 0; i < productName.length; i++) {
 
             //System.out.println(productName[i] + "=" + amount[i]);
             if(productName[i].equals("jean")){

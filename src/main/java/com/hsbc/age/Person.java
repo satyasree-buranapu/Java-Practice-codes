@@ -6,6 +6,7 @@ public class Person {
         this.name=name;
         this.age=age;
     }
+
     String name;
     int age;
     void showDetails(){

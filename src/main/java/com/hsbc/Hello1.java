@@ -2,8 +2,10 @@ package com.hsbc;
 
 public class Hello1 {
     public void hello1(){
+
         String str = "Hi my name is satyasree";
         String search = "satya";
+
         int searchlength=search.length();
         int searchIndex=0;
         for(int i=0;i<str.length()-1;i=i+1){

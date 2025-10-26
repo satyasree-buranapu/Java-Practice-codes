@@ -8,4 +8,9 @@ public class Destination {
        // System.out.println("destination"+time +"hours");
         System.out.println("destination"+"="+time+"hours");
     }
+
+    public static void main(String[] args) {
+        Destination destination=new Destination();
+        destination.destination();
+    }
 }
